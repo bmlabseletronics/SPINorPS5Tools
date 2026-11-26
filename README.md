@@ -6,8 +6,8 @@ Ferramenta de bancada da **BM Labs** para analisar, editar e validar imagens SPI
 
 | Sistema | Pacote |
 | --- | --- |
-| Windows x64 | [Baixar ZIP](./SPINorPS5Tools-Windows-x64.zip?raw=1) |
-| Linux x86-64 | [Baixar ZIP](./SPINorPS5Tools-Linux-x86_64.zip?raw=1) |
+| Windows x64 | [Baixar ZIP](https://github.com/bmlabseletronics/SPINorPS5Tools/releases/download/v1.0.0/SPINorPS5Tools-Windows-x64.zip) |
+| Linux x86-64 | [Baixar ZIP](https://github.com/bmlabseletronics/SPINorPS5Tools/releases/download/v1.0.0/SPINorPS5Tools-Linux-x86_64.zip) |
 
 Extraia o ZIP inteiro. As pastas `assets` e `fws` ficam ao lado do executável. No Windows, abra `SPINorPS5Tools.exe`. No Linux, execute `./SPINorPS5Tools-linux-x86_64` em uma sessão gráfica X11 ou XWayland. Clique em **Continuar** na tela de abertura.
 
