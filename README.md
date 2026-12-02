@@ -6,8 +6,8 @@ Ferramenta de bancada da **BM Labs** para analisar, editar e validar imagens SPI
 
 | Sistema | Pacote |
 | --- | --- |
-| Windows x64 | [Baixar ZIP](https://github.com/bmlabseletronics/SPINorPS5Tools/releases/download/v1.0.0/SPINorPS5Tools-Windows-x64.zip) |
-| Linux x86-64 | [Baixar ZIP](https://github.com/bmlabseletronics/SPINorPS5Tools/releases/download/v1.0.0/SPINorPS5Tools-Linux-x86_64.zip) |
+| Windows x64 | [Baixar ZIP](https://github.com/bmlabseletronics/SPINorPS5Tools/releases/latest/download/SPINorPS5Tools-Windows-x64.zip) |
+| Linux x86-64 | [Baixar ZIP](https://github.com/bmlabseletronics/SPINorPS5Tools/releases/latest/download/SPINorPS5Tools-Linux-x86_64.zip) |
 
 Extraia o ZIP inteiro. As pastas `assets` e `fws` ficam ao lado do executável. No Windows, abra `SPINorPS5Tools.exe`. No Linux, execute `./SPINorPS5Tools-linux-x86_64` em uma sessão gráfica X11 ou XWayland. Clique em **Continuar** na tela de abertura.
 
@@ -17,7 +17,7 @@ Extraia o ZIP inteiro. As pastas `assets` e `fws` ficam ao lado do executável. 
 - **Southbridge e USB PDC** — selecione a revisão do componente. O programa confere o pacote `.2bls` compatível com o firmware ativo e o aplica aos dois slots correspondentes.
 - **Conversão HDMI** — gera uma cópia da NOR para a troca de Realtek RTD2175P por Panasonic MN864739 com um interposer compatível.
 - **Validação e regeneração** — confira assinaturas, estrutura, hashes e entropia do dump. A regeneração combina a NVS atual com a de uma NOR doadora em três modos.
-- **Diagnóstico EMC e UART** — consulte o cache de erros da NOR, leia o histórico pelo leitor EMC conectado ou acompanhe a comunicação no terminal serial. O diagrama de ligação está disponível no menu.
+- **Diagnóstico EMC e UART** — consulte o cache de erros da NOR, limpe os códigos do dump salvando uma cópia, leia o histórico pelo leitor EMC conectado ou acompanhe a comunicação no terminal serial. O diagrama de ligação está disponível no menu.
 - **Pacotes 2BLS e PUP** — monte e extraia contêineres SLB2 e extraia arquivos de PUPs já descriptografados.
 
 ## Apoie o projeto
